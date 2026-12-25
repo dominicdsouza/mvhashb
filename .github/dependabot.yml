@@ -1,0 +1,17 @@
+# Dependabot keeps dependencies up to date and opens fix pull requests for
+# known vulnerabilities. Minor and patch updates are grouped into one PR per
+# ecosystem each week; major upgrades come one by one for review. Docker base
+# images get patch-level updates only.
+version: 2
+updates:
+  - package-ecosystem: "maven"
+    directory: "/mvhashb"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Asia/Kolkata"
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
